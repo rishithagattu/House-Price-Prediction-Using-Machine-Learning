@@ -1,4 +1,4 @@
-# House Price Prediction Model
+# Readme file
 
 This project trains and compares four regression algorithms on Kaggle's [House Prices: Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques) dataset:
 
@@ -7,7 +7,7 @@ This project trains and compares four regression algorithms on Kaggle's [House P
 - Random Forest
 - XGBoost
 
-It reports **MAE, MSE, RMSE, and R²**, and saves the best model by RMSE.
+It reports **MAE, MSE, RMSE, and RÂ²**, and saves the best model by RMSE.
 
 ## Setup
 
@@ -42,8 +42,9 @@ Optional arguments:
 
 ## Outputs
 
-- `outputs/metrics.csv`: model comparison with MAE, MSE, RMSE, and R².
+- `outputs/metrics.csv`: model comparison with MAE, MSE, RMSE, and RÂ².
 - `outputs/best_model.joblib`: fitted preprocessing + best estimator pipeline.
 - `outputs/model_metadata.json`: training configuration and selected model.
 
 The split uses 80% training data and 20% test data with `random_state=42`. Numeric missing values are median-imputed; categorical values are most-frequent-imputed and one-hot encoded. `Id` is excluded because it is an identifier, not a property feature.
+
